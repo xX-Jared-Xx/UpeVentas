@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo cuando el ítem está seleccionado o marcado -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#F2EFF8" />
+            <corners
+                android:topLeftRadius="0dp"
+                android:topRightRadius="0dp"
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Fondo cuando está presionado -->
+    <item android:state_pressed="true" android:drawable="@color/white" />
+
+    <!-- Fondo por defecto (transparente u otro color) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#7925D1" />
+            <corners
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp"
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp" />
+        </shape>
+    </item>
+</selector>
